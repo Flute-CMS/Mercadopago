@@ -1,0 +1,10 @@
+{
+    "name": "Mercadopago",
+    "version": "1.0.2",
+    "description": "Integrates MercadoPago payment gateway into Flute CMS",
+    "authors": ["Flames"],
+    "providers": [
+        "Flute\\Modules\\Mercadopago\\ServiceProviders\\MercadopagoServiceProvider"
+    ],
+    "dependencies": {}
+} 
